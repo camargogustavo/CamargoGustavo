@@ -15,4 +15,4 @@ SQL
 
 ### 📫 Contato
 - LinkedIn: [linkedin.com/in/gustavo-camargo-5498a2246](https://www.linkedin.com/in/gustavo-camargo-5498a2246/)
-- E-mail: [seu email profissional]
+- E-mail: [gustavoprofissional31@gmail.com]
