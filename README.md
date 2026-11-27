@@ -22,4 +22,4 @@ JUnit · Maven · SQL com JDBC · Spring Boot
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
 
 ### 📫 Contato
-[LinkedIn](https://www.linkedin.com/in/gustavo-camargo-5498a2246/) · gustavoprofissional31@gmail.com
+[LinkedIn](https://www.linkedin.com/in/gustavo-camargo-5498a2246/) · camargogustavo31@gmail.com
